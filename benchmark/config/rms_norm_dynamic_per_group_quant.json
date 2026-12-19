@@ -1,0 +1,9 @@
+{
+    "num_tokens": [1, 64, 512, 2048, 8192, 32768, 65536, 131072, 262144, 524288],
+    "hidden_size": 7168,
+    "group_size": 128,
+    "eps": 1e-06,
+    "dtype": "float16",
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "samples": 100
+}

@@ -1,0 +1,10 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "batch_size": [1, 512, 8192, 65536, 131072],
+    "num_experts": [128, 256, 192],
+    "top_k": [8,9,16],
+    "renormalize": true,
+    "dtype": "bfloat16",
+    "samples": 100
+}

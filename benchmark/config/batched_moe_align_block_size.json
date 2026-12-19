@@ -1,0 +1,10 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "max_tokens_per_batch": 131072,
+    "block_size": 128,
+    "num_experts": [32, 128, 256],
+    "num_tokens": [4096, 16384],
+    "dtype": "int64",
+    "samples": 100
+}
