@@ -1,0 +1,16 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "batch": 1,
+    "dim": 4,
+    "seqlen": [128, 1024, 4096],
+    "dstate": 8,
+    "n_groups": [1, 2],
+    "dtype": ["float32", "bfloat16"],
+    "has_D": [true, false],
+    "has_z": [true],
+    "has_delta_bias": [true],
+    "delta_softplus": [true],
+    "scan_chunks": [1, 3],
+    "samples": 1000
+}

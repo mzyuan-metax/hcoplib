@@ -1,0 +1,13 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "in_c": 8192,
+    "out_c": 8192,
+    "group_size": 128,
+    "split_k_iters": 0,
+    "thx": 0,
+    "thy": 0,
+    "dtype": "float16",
+    "seed": 42,
+    "samples": 1000
+}

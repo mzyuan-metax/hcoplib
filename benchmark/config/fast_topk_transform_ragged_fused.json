@@ -1,0 +1,8 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "batch_size": 32,
+    "vocab_size": 64000,
+    "dtype": "float32",
+    "samples": 1000
+}

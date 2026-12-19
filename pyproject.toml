@@ -1,0 +1,49 @@
+[build-system]
+# Should be mirrored in requirements/build.txt
+requires = [
+    "cmake>=3.26.1",
+    "ninja",
+    "pybind11 >= 2.13.1",
+    "torch>=2.10.0",
+    "packaging>=24.2",
+    "setuptools>=69.5.1,<80.0.0",
+    "setuptools-scm>=8.0",
+    "wheel",
+]
+build-backend = "setuptools.build_meta"
+
+[project.scripts]
+#hcoplib_init = "hcoplib:post_installation"
+hcoplib_version = "hcoplib:get_version"
+
+[tool.pytest.ini_options]
+addopts = "-m 'not full'"
+markers = [
+    "full: extended coverage excluded from the default test run",
+]
+
+[project]
+name = "hcoplib"
+authors = [{name = "hcoplib mars Team"}]
+license = { "file"= "LICENSE" }
+
+readme = "README.md"
+description = "op kernels for mars infer engine"
+classifiers = [
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.10",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = [
+    "torch>=2.10.0",
+    "pyyaml",
+    "pydantic >= 2.10",
+    "pybind11 >= 2.13.1",
+    "triton >= 2.0.0"
+]
+requires-python = ">3.9,<3.13"
+dynamic = [ "version", "optional-dependencies"]

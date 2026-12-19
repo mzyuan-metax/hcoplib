@@ -1,0 +1,15 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "num_tokens": 8192,
+    "num_experts": 256,
+    "n_group": 8,
+    "topk_group": 4,
+    "topk": 8,
+    "renormalize": true,
+    "routed_scaling_factor": 2.0,
+    "scoring_func": 1,
+    "dtype": "bfloat16",
+    "seed": 42,
+    "samples": 1000
+}

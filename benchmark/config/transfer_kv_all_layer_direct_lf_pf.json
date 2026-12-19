@@ -1,0 +1,13 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "num_layers": 32,
+    "page_size": 16,
+    "head_dim": 128,
+    "num_heads": 8,
+    "total_pages": 8192,
+    "copy_pages": 1024,
+    "dtype": "float16",
+    "seed": 42,
+    "samples": 100
+}

@@ -1,0 +1,12 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "batch_size_list": [512],
+    "q_head_num": [32],
+    "kv_head_num": [8],
+    "head_size": [128],
+    "max_seq_len": [8192],
+    "rope_offset": [0],
+    "dtype": ["bfloat16"],
+    "samples": 1000
+}

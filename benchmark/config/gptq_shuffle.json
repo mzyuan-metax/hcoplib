@@ -1,0 +1,9 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "in_features": 1024,
+    "out_features": 4096,
+    "bits": 4,
+    "dtype": "int32",
+    "samples": 1000
+}
