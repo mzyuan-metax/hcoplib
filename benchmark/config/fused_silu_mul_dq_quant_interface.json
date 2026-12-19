@@ -1,0 +1,8 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "num_tokens": [1, 64, 512, 4096, 16384],
+    "hidden_size": [2048, 4096],
+    "dtype": "bfloat16",
+    "samples": 100
+}

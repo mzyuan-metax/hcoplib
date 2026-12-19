@@ -1,0 +1,10 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "batch_size": [1, 64, 512, 4096, 16384],
+    "hidden_size": [2048, 4096],
+    "dtype": "bfloat16",
+    "eps": 1e-06,
+    "enable_pdl": false,
+    "samples": 100
+}

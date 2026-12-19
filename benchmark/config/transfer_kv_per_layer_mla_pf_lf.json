@@ -1,0 +1,13 @@
+{
+    "device_id": 0,
+    "device_name": ["Mars C500", "Mars C600-UL", "Mars C600-U"],
+    "layer_id": 16,
+    "num_layers": 32,
+    "num_tokens": [1, 128, 1024, 8192, 16384],
+    "head_num": [8, 32],
+    "head_dim": 128,
+    "block_quota": 256,
+    "num_warps_per_block": 4,
+    "dtype": "bfloat16",
+    "samples": 100
+}
