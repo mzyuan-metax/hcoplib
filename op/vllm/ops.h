@@ -632,7 +632,8 @@ void fused_gdn_decode_post_conv_mtp(
     torch::Tensor const& num_accepted_tokens,
     torch::Tensor& state, torch::Tensor const& output_gate,
     torch::Tensor const& norm_weight, torch::Tensor& out,
-    double scale, double norm_eps, const std::string& output_gate_activation);
+    double scale, double norm_eps, const std::string& output_gate_activation,
+    bool enable_pdl);
 
 #endif
 
@@ -725,4 +726,3 @@ void ngram_compute_n_gram_ids(
     torch::Tensor& column_starts, torch::Tensor& n_gram_ids);
 
 torch::stable::Tensor hadacore_transform(torch::stable::Tensor x, bool inplace);
-

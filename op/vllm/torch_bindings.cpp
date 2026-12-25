@@ -719,7 +719,7 @@ TORCH_LIBRARY_EXPAND(TORCH_EXTENSION_NAME, ops) {
       "Tensor state_indices, Tensor cu_seqlens, Tensor num_accepted_tokens, "
       "Tensor! state, Tensor output_gate, Tensor norm_weight, Tensor! out, "
       "float scale, float norm_eps=1e-5, "
-      "str output_gate_activation='silu') -> ()");
+      "str output_gate_activation='silu', bool enable_pdl=False) -> ()");
   ops.impl("fused_gdn_decode_post_conv_mtp", torch::kCUDA, &fused_gdn_decode_post_conv_mtp);
 #endif
 

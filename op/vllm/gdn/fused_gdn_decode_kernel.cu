@@ -429,7 +429,8 @@ void fused_gdn_decode_post_conv_mtp(
     torch::Tensor const& num_accepted_tokens,
     torch::Tensor& state, torch::Tensor const& output_gate,
     torch::Tensor const& norm_weight, torch::Tensor& out,
-    double scale, double norm_eps, const std::string& output_gate_activation) {
+    double scale, double norm_eps, const std::string& output_gate_activation,
+    bool enable_pdl) {
   DEBUG_TRACE_PARAMS(mixed_qkv, a, b, a_log, dt_bias, state_indices, cu_seqlens, num_accepted_tokens, state, output_gate, norm_weight, out, scale, norm_eps, output_gate_activation);
   DEBUG_DUMP_PARAMS(mixed_qkv, a, b, a_log, dt_bias, state_indices, cu_seqlens, num_accepted_tokens, state, output_gate, norm_weight, out, scale, norm_eps, output_gate_activation);
   using torch::ScalarType;
