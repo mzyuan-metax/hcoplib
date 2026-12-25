@@ -5,8 +5,7 @@
 hcOpLib 是面向 Mars HTHPCC（hpcc）平台**自研**的推理算子库（非开源上游移植）：为 vLLM、SGLang、LMDeploy 等推理框架提供高性能自定义算子内核与一组共享「default」算子。内核基于 hpcc 运行时与算子库（hcBLAS、hctlass、hccl 等）实现，由 `htcc` 工具链与 `cmake_hpcc` 构建，经多个 pybind11/`TORCH_LIBRARY` 扩展模块暴露给 Python，并已在真实 Mars GPU 上完成编译与功能验证。
 
 > 本仓为 hpcc 平台自研算子库（Apache-2.0，见 [LICENSE](LICENSE)）。
-> **Mars 版本**：`hcoplib0.4.17-hpcc3.10.2.6` ——
-> 本仓发布版本标识；其余版本线信息见 tags 与 [AGENTS.md](AGENTS.md)。
+> 版本线与发布标识（含 SDK 版本）见 [AGENTS.md](AGENTS.md) 与 tags。
 
 ## 特性
 
