@@ -44,7 +44,7 @@ CMAKE_EXECUTABLE = 'cmake' if not USE_HPCC else 'cmake_hpcc'
 #Python 当前解释器的扩展后缀
 ext_suffix = sysconfig.get_config_var('EXT_SUFFIX') or '.so'
 name="hcoplib"
-hcoplib_version="0.4.17"
+hcoplib_version="0.4.18"
 
 
 
